@@ -6,7 +6,7 @@
 
 # Support
 
-A question, a bug or an idea? Write to **marienfournier11@icloud.com**, or from the App: *Settings › Help › Contact us or report an ad*. For a bug, add your device model, your iOS version and the level you were playing.
+A question, a bug or an idea? Write to **marienfournier11@icloud.com**, or from the App: *Settings › Help*, with *Give us feedback* or *Contact us or report an ad*. For a bug, add your device model, your iOS version and the level you were playing.
 
 **My coins did not arrive after a purchase.** Check your connection, then close and reopen the App. If they are still missing, send us the date of the purchase.
 
@@ -22,7 +22,7 @@ A question, a bug or an idea? Write to **marienfournier11@icloud.com**, or from 
 
 # Assistance
 
-Une question, un bug, une idée ? Écrivez à **marienfournier11@icloud.com**, ou depuis l'Application : *Réglages › Aide › Nous écrire ou signaler une pub*. Pour un bug, indiquez le modèle de votre appareil, votre version d'iOS et le niveau concerné.
+Une question, un bug, une idée ? Écrivez à **marienfournier11@icloud.com**, ou depuis l'Application : *Réglages › Aide*, avec *Nous faire un retour* ou *Nous écrire ou signaler une pub*. Pour un bug, indiquez le modèle de votre appareil, votre version d'iOS et le niveau concerné.
 
 **Mes pièces ne sont pas arrivées après un achat.** Vérifiez votre connexion, puis fermez et rouvrez l'Application. Si elles manquent toujours, envoyez-nous la date de l'achat.
 
