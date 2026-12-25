@@ -17,7 +17,7 @@ This Privacy Policy explains how the Final Flare game for iPhone and iPad ("**Fi
 
 - **No account and no server of ours.** We do not ask for your name, e-mail address or phone number to play. Your progress stays on your device.
 - **Ads are rewarded videos only.** One plays only when you ask for it.
-- **Players under 16, or who do not share their age range, never receive personalised ads, are never asked for tracking permission, and no audience measurement is collected for them.**
+- **Players who declare being under 16, or whose age range is unknown, never receive personalised ads, are never asked for tracking permission, and no audience measurement is collected for them.**
 - **Audience measurement**, if your version offers it, only works **with your consent, in every country**.
 - **We do not sell your data for money** (US users: see section 9).
 
@@ -26,7 +26,7 @@ This Privacy Policy explains how the Final Flare game for iPhone and iPad ("**Fi
 | Feature | Data | Where | Legal basis (GDPR Art. 6) | Retention |
 |---|---|---|---|---|
 | Game and progress | Scores, coins, planes, liveries, missions, settings | Your device, and its backups if you make them | Contract | Until you delete the App |
-| Age range | Under 16, 16 to 17, or 18 and over, shared by Apple's age range request. We never receive a date of birth | Your device. Only the matching ad setting (child or teen) is sent to Google | Legitimate interest in protecting minors | Until you delete the App |
+| Age range | The range you choose when you first open the App (under 16, 16 or 17, 18 and over), or, where the law requires it, the range shared by Apple. No date of birth is requested or received | Your device. Only the matching ad setting (child or teen) is sent to Google | Legitimate interest in protecting minors | Until you delete the App |
 | Tilt control (optional) | Device motion data, processed in real time | Your device only; never stored or sent | Contract | Not kept |
 | Daily reminder (optional) | Local notification | Your device | Contract (and your iOS permission) | Until turned off |
 | Game Center | Your Game Center profile, scores and achievements | Apple, only if you are signed in to Game Center | Contract | Under Apple's policy |
@@ -53,13 +53,13 @@ Google and Apple may process data in the United States. These transfers rely on 
 
 Ads are limited to content rated for all ages. The reward is the same whatever your choices.
 
-- **Under 16, or age not shared**: ad requests are marked as child-directed. No personalised ads, no advertising identifier, no tracking request.
+- **Under 16, or age unknown**: ad requests are marked as child-directed. No personalised ads, no advertising identifier, no tracking request.
 - **16 and 17**: ad requests are marked as coming from a teenager. No personalised ads, no tracking request. Google's consent message is shown where the law requires it.
-- **18 and over**: Google's consent message is shown where the law requires it, then Apple's App Tracking Transparency request, unless you refused everything in that message. Where the message is not required, ads may be personalised; the advertising identifier is still used only if you allow tracking.
+- **18 and over**: Google's consent message is shown where the law requires it, then Apple's App Tracking Transparency request, once, when you ask for a video, unless you refused everything in that message. Where the message is not required, ads may be personalised; the advertising identifier is still used only if you allow tracking.
 
-**When Google is contacted.** iOS asks for your age range the first time you want a video or accept audience measurement, or when the App opens where the law requires it. After that, the App contacts Google each time it opens, to check your consent and sometimes to load a video in advance.
+**When Google is contacted.** The App asks for your age range when you first open it. Where the law requires it, Apple's age range request is used instead. Google is not contacted before your answer. After it, the App contacts Google each time it opens, to check your consent and sometimes to load a video in advance. Where the law requires it, Google's consent message is shown on the home screen or, if it could not be checked there, just before a video.
 
-**If you decline to share your age**, the App treats you as under 16 and remembers it. This cannot be changed in the App. Deleting and reinstalling the App clears it, but also erases your progress and coins.
+**If you decline Apple's age range request**, the App treats you as under 16 and remembers it. If your age range cannot be determined for a technical reason, you are treated as under 16 until the App is next opened.
 
 **Change your choices at any time:**
 
@@ -85,9 +85,11 @@ You may lodge a complaint with the **CNIL** (3 place de Fontenoy, TSA 80715, 753
 
 Final Flare is a general-audience game. We set the limit at 16 in every country, the highest age of digital consent in the European Union (15 in France).
 
+The age range is declared by the player and we do not verify it. The question comes before any contact with Google, and we keep only the range, never an exact age. We therefore do not know whether a player under 16 is also under 13: every player under 16 gets the protection intended for children.
+
 For a player under 16, or whose age is unknown, the technical identifiers and IP address received by Google AdMob serve only to deliver non-personalised ads, limit how often they appear and measure them. Requests are marked as child-directed, which turns off personalised ads and the advertising identifier at Google. They are not used to contact a child or build a profile. A child cannot make personal information public through us; Game Center is managed by Apple.
 
-**Parents:** you can ask us what data we hold about your child, have it deleted, or refuse any further collection, by writing to us or by deleting the App. You can also restrict Game Center, purchases and age sharing in Apple's family settings.
+**Parents:** the age range cannot be changed in the App. It is asked again only after a reinstallation, which may erase progress and coins. You can ask us what data we hold about your child, have it deleted, or refuse any further collection, by writing to us or by deleting the App. You can also restrict Game Center, purchases and age sharing in Apple's family settings.
 
 ## 8. Security
 
@@ -120,7 +122,7 @@ La présente politique explique comment le jeu Final Flare pour iPhone et iPad (
 
 - **Pas de compte et aucun serveur à nous.** Nous ne vous demandons ni nom, ni e-mail, ni téléphone pour jouer. Votre progression reste sur votre appareil.
 - **Les publicités sont uniquement des vidéos récompensées.** Une vidéo ne se lance que si vous la demandez.
-- **Les joueurs de moins de 16 ans, ou qui ne communiquent pas leur tranche d'âge, ne reçoivent jamais de publicité personnalisée, ne voient jamais la demande de suivi, et aucune mesure d'audience n'est collectée pour eux.**
+- **Les joueurs qui déclarent avoir moins de 16 ans, ou dont la tranche d'âge est inconnue, ne reçoivent jamais de publicité personnalisée, ne voient jamais la demande de suivi, et aucune mesure d'audience n'est collectée pour eux.**
 - **La mesure d'audience**, si votre version la propose, ne fonctionne **qu'avec votre accord, dans tous les pays**.
 - **Nous ne vendons pas vos données contre de l'argent** (utilisateurs américains : voir section 9).
 
@@ -129,7 +131,7 @@ La présente politique explique comment le jeu Final Flare pour iPhone et iPad (
 | Fonction | Données | Où | Base légale (art. 6 RGPD) | Durée |
 |---|---|---|---|---|
 | Jeu et progression | Scores, pièces, avions, peintures, missions, réglages | Votre appareil, et ses sauvegardes si vous en faites | Contrat | Jusqu'à suppression de l'Application |
-| Tranche d'âge | Moins de 16 ans, 16 à 17 ans, ou 18 ans et plus, transmise par la demande de tranche d'âge d'Apple. Nous ne recevons jamais de date de naissance | Votre appareil. Seul le réglage publicitaire correspondant (enfant ou adolescent) est envoyé à Google | Intérêt légitime à protéger les mineurs | Jusqu'à suppression de l'Application |
+| Tranche d'âge | La tranche que vous choisissez à la première ouverture (moins de 16 ans, 16 ou 17 ans, 18 ans ou plus) ou, là où la loi l'impose, celle transmise par Apple. Aucune date de naissance n'est demandée ni reçue | Votre appareil. Seul le réglage publicitaire correspondant (enfant ou adolescent) est envoyé à Google | Intérêt légitime à protéger les mineurs | Jusqu'à suppression de l'Application |
 | Pilotage par inclinaison (facultatif) | Données de mouvement, traitées en temps réel | Votre appareil uniquement ; jamais enregistrées ni envoyées | Contrat | Aucune conservation |
 | Rappel quotidien (facultatif) | Notification locale | Votre appareil | Contrat (et votre autorisation iOS) | Jusqu'à désactivation |
 | Game Center | Votre profil Game Center, vos scores et vos succès | Apple, seulement si vous êtes connecté à Game Center | Contrat | Selon la politique d'Apple |
@@ -156,13 +158,13 @@ Google et Apple peuvent traiter des données aux États-Unis. Ces transferts rep
 
 Les publicités sont limitées aux contenus tout public. La récompense est la même quels que soient vos choix.
 
-- **Moins de 16 ans, ou âge non communiqué** : les demandes de publicité sont signalées comme destinées aux enfants. Aucune publicité personnalisée, aucun identifiant publicitaire, aucune demande de suivi.
+- **Moins de 16 ans, ou âge inconnu** : les demandes de publicité sont signalées comme destinées aux enfants. Aucune publicité personnalisée, aucun identifiant publicitaire, aucune demande de suivi.
 - **16 et 17 ans** : les demandes sont signalées comme venant d'un adolescent. Aucune publicité personnalisée, aucune demande de suivi. Le message de consentement de Google s'affiche là où la loi l'exige.
-- **18 ans et plus** : le message de consentement de Google s'affiche là où la loi l'exige, puis la demande de suivi d'Apple (App Tracking Transparency), sauf si vous avez tout refusé dans ce message. Là où le message n'est pas exigé, la publicité peut être personnalisée ; l'identifiant publicitaire n'est toujours utilisé que si vous autorisez le suivi.
+- **18 ans et plus** : le message de consentement de Google s'affiche là où la loi l'exige, puis la demande de suivi d'Apple (App Tracking Transparency), une seule fois, quand vous demandez une vidéo, sauf si vous avez tout refusé dans ce message. Là où le message n'est pas exigé, la publicité peut être personnalisée ; l'identifiant publicitaire n'est toujours utilisé que si vous autorisez le suivi.
 
-**Quand Google est contacté.** iOS demande votre tranche d'âge la première fois que vous voulez une vidéo ou que vous acceptez la mesure d'audience, ou à l'ouverture de l'Application là où la loi l'impose. Ensuite, l'Application contacte Google à chaque ouverture, pour vérifier votre consentement et parfois charger une vidéo à l'avance.
+**Quand Google est contacté.** L'Application demande votre tranche d'âge à la première ouverture. Là où la loi l'impose, la demande de tranche d'âge d'Apple la remplace. Google n'est pas contacté avant votre réponse. Ensuite, l'Application contacte Google à chaque ouverture, pour vérifier votre consentement et parfois charger une vidéo à l'avance. Là où la loi l'exige, le message de consentement de Google s'affiche à l'accueil ou, si la vérification n'a pas pu s'y faire, juste avant une vidéo.
 
-**Si vous refusez de communiquer votre âge**, l'Application vous traite comme un joueur de moins de 16 ans et s'en souvient. Ce choix ne se modifie pas dans l'Application. La supprimer puis la réinstaller l'efface, mais efface aussi votre progression et vos pièces.
+**Si vous refusez la demande de tranche d'âge d'Apple**, l'Application vous traite comme un joueur de moins de 16 ans et s'en souvient. Si votre tranche d'âge ne peut pas être déterminée pour une raison technique, vous êtes traité comme un joueur de moins de 16 ans jusqu'à la prochaine ouverture de l'Application.
 
 **Modifier vos choix à tout moment :**
 
@@ -188,9 +190,11 @@ Vous pouvez introduire une réclamation auprès de la **CNIL** (3 place de Fonte
 
 Final Flare est un jeu tout public. Nous fixons la limite à 16 ans dans tous les pays, l'âge le plus élevé du consentement numérique dans l'Union européenne (15 ans en France).
 
+La tranche d'âge est déclarée par le joueur et nous ne la vérifions pas. La question est posée avant tout contact avec Google, et nous gardons seulement la tranche, jamais un âge exact. Nous ne savons donc pas si un joueur de moins de 16 ans a aussi moins de 13 ans : tous les moins de 16 ans reçoivent la protection prévue pour les enfants.
+
 Pour un joueur de moins de 16 ans, ou dont l'âge est inconnu, les identifiants techniques et l'adresse IP reçus par Google AdMob servent seulement à diffuser des publicités non personnalisées, à en limiter la répétition et à les mesurer. Les demandes sont signalées comme destinées aux enfants, ce qui coupe chez Google la publicité personnalisée et l'identifiant publicitaire. Ils ne servent ni à contacter un enfant ni à établir son profil. Un enfant ne peut pas rendre publiques des informations personnelles par notre intermédiaire ; Game Center est géré par Apple.
 
-**Parents :** vous pouvez nous demander quelles données nous détenons sur votre enfant, les faire supprimer ou refuser toute nouvelle collecte, en nous écrivant ou en supprimant l'Application. Vous pouvez aussi encadrer Game Center, les achats et le partage de l'âge dans les réglages familiaux d'Apple.
+**Parents :** la tranche d'âge ne se modifie pas dans l'Application. Elle n'est redemandée qu'après une réinstallation, qui peut effacer la progression et les pièces. Vous pouvez nous demander quelles données nous détenons sur votre enfant, les faire supprimer ou refuser toute nouvelle collecte, en nous écrivant ou en supprimant l'Application. Vous pouvez aussi encadrer Game Center, les achats et le partage de l'âge dans les réglages familiaux d'Apple.
 
 ## 8. Sécurité
 
