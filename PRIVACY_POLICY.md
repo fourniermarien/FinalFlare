@@ -1,6 +1,6 @@
 # Final Flare — Privacy Policy / Politique de confidentialité
 
-**Last updated / Dernière mise à jour : December 25, 2026 / 25 décembre 2026**
+**Last updated / Dernière mise à jour : December 29, 2026 / 29 décembre 2026**
 
 [English](#privacy-policy) · [Français](#politique-de-confidentialité)
 
@@ -17,8 +17,8 @@ This Privacy Policy explains how the Final Flare game for iPhone and iPad ("**Fi
 
 - **No account and no server of ours.** We do not ask for your name, e-mail address or phone number to play. Your progress stays on your device.
 - **Ads are rewarded videos only.** One plays only when you ask for it.
-- **Players who declare being under 16, or whose age range is unknown, never receive personalised ads, are never asked for tracking permission, and no audience measurement is collected for them.**
-- **Audience measurement**, if your version offers it, only works **with your consent, in every country**.
+- **Players who declare being under 16, or whose age range is unknown, never receive personalised ads, are never asked for tracking permission, and no audience measurement or crash report from Firebase is collected for them.**
+- **Audience measurement and crash reports**, if your version offers them, only work **with your consent, in every country**.
 - **We do not sell your data for money** (US users: see section 9).
 
 ## 2. Information processed
@@ -30,9 +30,10 @@ This Privacy Policy explains how the Final Flare game for iPhone and iPad ("**Fi
 | Tilt control (optional) | Device motion data, processed in real time | Your device only; never stored or sent | Contract | Not kept |
 | Daily reminder (optional) | Local notification | Your device | Contract (and your iOS permission) | Until turned off |
 | Game Center | Your Game Center profile, scores and achievements | Apple, only if you are signed in to Game Center | Contract | Under Apple's policy |
-| In-app purchases (coins) | Proof of purchase and transaction number provided by Apple. We never see your payment details | Your device, Apple | Contract | On your device, until you delete the App; at Apple, under its policy |
+| In-app purchases (coins, starter pack) | Proof of purchase and transaction number provided by Apple. We never see your payment details | Your device, Apple | Contract | On your device, until you delete the App; at Apple, under its policy |
 | Rewarded ads | IP address and the approximate location derived from it, device identifiers, ads viewed and interactions with them, crash and performance data. Advertising identifier: only if you allow tracking in iOS | Google AdMob (independent controller) | Consent where the law requires it; otherwise, legitimate interest in funding the free game | Under Google's policy |
-| Audience measurement (16+ only, if offered) | Levels started and finished, success or cause of failure, tutorial steps, app opens and sessions, coin purchases (product and price), device model, iOS and App versions, language, approximate location derived from the IP address, installation identifier. Never used for advertising | Google (Google Analytics for Firebase) | Consent, in every country | 14 months maximum |
+| Audience measurement (16+ only, if offered) | Levels started and finished, success or cause of failure, tutorial steps, app opens and sessions, purchases (product and price), coins earned and spent and the item bought with them, shop and starter pack views, videos requested to double your coins, device model, iOS and App versions, language, approximate location derived from the IP address, installation identifier. Never used for advertising | Google (Google Analytics for Firebase) | Consent, in every country | 14 months maximum |
+| Crash reports (16+ only, if offered, same consent as audience measurement) | Where in the code the App stopped, date and time, device model and state (such as memory and storage), iOS and App versions, installation identifiers. Never used for advertising | Google (Firebase Crashlytics) | Consent, in every country | 90 days, then deleted by Google |
 | Contacting us | Your e-mail address, your message and any technical details you leave in it | Your mail app and ours | Legitimate interest in replying to you | 3 years after our last exchange or, for a claim, until the limitation period ends (5 years) |
 
 The App never accesses your precise location, photos, camera, microphone or contacts. There is no chat between players. You are never required to provide optional data: refusing never prevents you from playing. We make no automated decision that has legal or similarly significant effects on you.
@@ -42,7 +43,7 @@ The App never accesses your precise location, photos, camera, microphone or cont
 | Partner | Role | Policy |
 |---|---|---|
 | Google — AdMob and User Messaging Platform (consent) | Independent controller for advertising; consent management | https://policies.google.com/privacy · https://business.safety.google/privacy/ |
-| Google — Google Analytics for Firebase, if offered | Processor | https://firebase.google.com/support/privacy |
+| Google — Google Analytics for Firebase and Firebase Crashlytics, if offered | Processor | https://firebase.google.com/support/privacy |
 | Apple — App Store, Game Center | Independent controller for its own services | https://www.apple.com/legal/privacy/ |
 
 If you accept personalised ads, data may also be received by the advertising partners listed in Google's consent message. We only use partners that must protect your data at least as well as this Policy and Apple's rules require.
@@ -55,7 +56,7 @@ Ads are limited to content rated for all ages. The reward is the same whatever y
 
 - **Under 16, or age unknown**: ad requests are marked as child-directed. No personalised ads, no advertising identifier, no tracking request.
 - **16 and 17**: ad requests are marked as coming from a teenager. No personalised ads, no tracking request. Google's consent message is shown where the law requires it.
-- **18 and over**: Google's consent message is shown where the law requires it, then Apple's App Tracking Transparency request, once, when you ask for a video, unless you refused everything in that message. Where the message is not required, ads may be personalised; the advertising identifier is still used only if you allow tracking.
+- **18 and over**: Google's consent message is shown where the law requires it, then Apple's App Tracking Transparency request, once, when you first open the App, unless you refused everything in that message. Where the message is not required, ads may be personalised; the advertising identifier is still used only if you allow tracking.
 
 **When Google is contacted.** The App asks for your age range when you first open it. Where the law requires it, Apple's age range request is used instead. Google is not contacted before your answer. After it, the App contacts Google each time it opens, to check your consent and sometimes to load a video in advance. Where the law requires it, Google's consent message is shown on the home screen or, if it could not be checked there, just before a video.
 
@@ -65,11 +66,11 @@ Ads are limited to content rated for all ages. The reward is the same whatever y
 
 - Ads: in the App, *Settings › Privacy › Ad privacy choices* (shown where the law requires it).
 - Tracking: *iOS Settings › Privacy & Security › Tracking*.
-- Audience measurement, if offered: in the App, *Settings › Privacy › Share statistics*. Turning it off stops collection and erases the identifier from your device. Data already received by Google is kept for 14 months at most.
+- Audience measurement and crash reports, if offered: in the App, *Settings › Privacy › Share statistics*. Turning it off stops collection and erases from your device the statistics identifier and any crash report not yet sent. Data already received by Google is kept for 14 months at most, and crash reports for 90 days.
 
 ## 5. Deleting your data
 
-Deleting the App erases the data it keeps on your device, including purchased coins. Backups of your device and data already sent to Game Center are managed with Apple. For data held by Google, use the choices in section 4 and Google's controls (https://myaccount.google.com/data-and-privacy). To have your messages deleted, write to us.
+Deleting the App erases the data it keeps on your device, including purchased coins. Apple can restore the starter pack after a reinstallation. Backups of your device and data already sent to Game Center are managed with Apple. For data held by Google, use the choices in section 4 and Google's controls (https://myaccount.google.com/data-and-privacy). To have your messages deleted, write to us.
 
 ## 6. Your rights
 
@@ -97,7 +98,7 @@ Data stays on your device whenever possible, and exchanges with our partners are
 
 ## 9. Users in the United States
 
-- Categories of data: identifiers, app usage, approximate location, diagnostic data and, if you write to us, your e-mail address.
+- Categories of data: identifiers, app usage, purchases, approximate location, diagnostic data and, if you write to us, your e-mail address.
 - **We do not sell your data for money.** Google may use identifiers to show targeted advertising to adults, which some state laws treat as a "sale" or "sharing". You can opt out by refusing Apple's tracking permission and, where shown, through *Settings › Privacy › Ad privacy choices*. This never applies to a player who declares being under 18.
 - You can ask us to access, correct or delete your data. We will not discriminate against you for exercising your rights.
 
@@ -122,8 +123,8 @@ La présente politique explique comment le jeu Final Flare pour iPhone et iPad (
 
 - **Pas de compte et aucun serveur à nous.** Nous ne vous demandons ni nom, ni e-mail, ni téléphone pour jouer. Votre progression reste sur votre appareil.
 - **Les publicités sont uniquement des vidéos récompensées.** Une vidéo ne se lance que si vous la demandez.
-- **Les joueurs qui déclarent avoir moins de 16 ans, ou dont la tranche d'âge est inconnue, ne reçoivent jamais de publicité personnalisée, ne voient jamais la demande de suivi, et aucune mesure d'audience n'est collectée pour eux.**
-- **La mesure d'audience**, si votre version la propose, ne fonctionne **qu'avec votre accord, dans tous les pays**.
+- **Les joueurs qui déclarent avoir moins de 16 ans, ou dont la tranche d'âge est inconnue, ne reçoivent jamais de publicité personnalisée, ne voient jamais la demande de suivi, et ni mesure d'audience ni rapport de plantage de Firebase ne sont collectés pour eux.**
+- **La mesure d'audience et les rapports de plantage**, si votre version les propose, ne fonctionnent **qu'avec votre accord, dans tous les pays**.
 - **Nous ne vendons pas vos données contre de l'argent** (utilisateurs américains : voir section 9).
 
 ## 2. Données traitées
@@ -135,9 +136,10 @@ La présente politique explique comment le jeu Final Flare pour iPhone et iPad (
 | Pilotage par inclinaison (facultatif) | Données de mouvement, traitées en temps réel | Votre appareil uniquement ; jamais enregistrées ni envoyées | Contrat | Aucune conservation |
 | Rappel quotidien (facultatif) | Notification locale | Votre appareil | Contrat (et votre autorisation iOS) | Jusqu'à désactivation |
 | Game Center | Votre profil Game Center, vos scores et vos succès | Apple, seulement si vous êtes connecté à Game Center | Contrat | Selon la politique d'Apple |
-| Achats intégrés (pièces) | Preuve d'achat et numéro de transaction fournis par Apple. Nous ne voyons jamais vos données de paiement | Votre appareil, Apple | Contrat | Sur votre appareil, jusqu'à suppression de l'Application ; chez Apple, selon sa politique |
+| Achats intégrés (pièces, pack de départ) | Preuve d'achat et numéro de transaction fournis par Apple. Nous ne voyons jamais vos données de paiement | Votre appareil, Apple | Contrat | Sur votre appareil, jusqu'à suppression de l'Application ; chez Apple, selon sa politique |
 | Publicités récompensées | Adresse IP et localisation approximative qui en découle, identifiants de l'appareil, publicités vues et interactions avec elles, données de plantage et de performance. Identifiant publicitaire : seulement si vous autorisez le suivi dans iOS | Google AdMob (responsable indépendant) | Consentement là où la loi l'exige ; sinon, intérêt légitime à financer le jeu gratuit | Selon la politique de Google |
-| Mesure d'audience (16 ans et plus, si proposée) | Niveaux commencés et terminés, réussite ou cause de l'échec, étapes du tutoriel, ouvertures et sessions, achats de pièces (produit et prix), modèle de l'appareil, versions d'iOS et de l'Application, langue, localisation approximative déduite de l'adresse IP, identifiant d'installation. Jamais utilisés pour la publicité | Google (Google Analytics for Firebase) | Consentement, dans tous les pays | 14 mois maximum |
+| Mesure d'audience (16 ans et plus, si proposée) | Niveaux commencés et terminés, réussite ou cause de l'échec, étapes du tutoriel, ouvertures et sessions, achats (produit et prix), pièces gagnées et dépensées et article obtenu avec elles, ouvertures de la boutique et du pack de départ, vidéos demandées pour doubler vos pièces, modèle de l'appareil, versions d'iOS et de l'Application, langue, localisation approximative déduite de l'adresse IP, identifiant d'installation. Jamais utilisés pour la publicité | Google (Google Analytics for Firebase) | Consentement, dans tous les pays | 14 mois maximum |
+| Rapports de plantage (16 ans et plus, si proposés, même accord que la mesure d'audience) | Endroit du code où l'Application s'est arrêtée, date et heure, modèle et état de l'appareil (mémoire et stockage, par exemple), versions d'iOS et de l'Application, identifiants d'installation. Jamais utilisés pour la publicité | Google (Firebase Crashlytics) | Consentement, dans tous les pays | 90 jours, puis suppression par Google |
 | Nous contacter | Votre e-mail, votre message et les informations techniques que vous y laissez | Votre messagerie et la nôtre | Intérêt légitime à vous répondre | 3 ans après notre dernier échange ou, en cas de réclamation, jusqu'à la fin des délais de prescription (5 ans) |
 
 L'Application n'accède jamais à votre position précise, à vos photos, à votre caméra, à votre micro ni à vos contacts. Il n'y a aucune discussion entre joueurs. Les données facultatives ne sont jamais obligatoires : refuser ne vous empêche jamais de jouer. Nous ne prenons aucune décision automatisée ayant des effets juridiques ou importants pour vous.
@@ -147,7 +149,7 @@ L'Application n'accède jamais à votre position précise, à vos photos, à vot
 | Partenaire | Rôle | Politique |
 |---|---|---|
 | Google — AdMob et User Messaging Platform (consentement) | Responsable indépendant pour la publicité ; gestion du consentement | https://policies.google.com/privacy?hl=fr · https://business.safety.google/privacy/ |
-| Google — Google Analytics for Firebase, si proposé | Sous-traitant | https://firebase.google.com/support/privacy |
+| Google — Google Analytics for Firebase et Firebase Crashlytics, si proposés | Sous-traitant | https://firebase.google.com/support/privacy |
 | Apple — App Store, Game Center | Responsable indépendant pour ses propres services | https://www.apple.com/fr/legal/privacy/ |
 
 Si vous acceptez la publicité personnalisée, des données peuvent aussi être reçues par les partenaires publicitaires listés dans le message de consentement de Google. Nous n'utilisons que des partenaires tenus de protéger vos données au moins aussi bien que cette politique et les règles d'Apple l'exigent.
@@ -160,7 +162,7 @@ Les publicités sont limitées aux contenus tout public. La récompense est la m
 
 - **Moins de 16 ans, ou âge inconnu** : les demandes de publicité sont signalées comme destinées aux enfants. Aucune publicité personnalisée, aucun identifiant publicitaire, aucune demande de suivi.
 - **16 et 17 ans** : les demandes sont signalées comme venant d'un adolescent. Aucune publicité personnalisée, aucune demande de suivi. Le message de consentement de Google s'affiche là où la loi l'exige.
-- **18 ans et plus** : le message de consentement de Google s'affiche là où la loi l'exige, puis la demande de suivi d'Apple (App Tracking Transparency), une seule fois, quand vous demandez une vidéo, sauf si vous avez tout refusé dans ce message. Là où le message n'est pas exigé, la publicité peut être personnalisée ; l'identifiant publicitaire n'est toujours utilisé que si vous autorisez le suivi.
+- **18 ans et plus** : le message de consentement de Google s'affiche là où la loi l'exige, puis la demande de suivi d'Apple (App Tracking Transparency), une seule fois, à la première ouverture de l'Application, sauf si vous avez tout refusé dans ce message. Là où le message n'est pas exigé, la publicité peut être personnalisée ; l'identifiant publicitaire n'est toujours utilisé que si vous autorisez le suivi.
 
 **Quand Google est contacté.** L'Application demande votre tranche d'âge à la première ouverture. Là où la loi l'impose, la demande de tranche d'âge d'Apple la remplace. Google n'est pas contacté avant votre réponse. Ensuite, l'Application contacte Google à chaque ouverture, pour vérifier votre consentement et parfois charger une vidéo à l'avance. Là où la loi l'exige, le message de consentement de Google s'affiche à l'accueil ou, si la vérification n'a pas pu s'y faire, juste avant une vidéo.
 
@@ -170,11 +172,11 @@ Les publicités sont limitées aux contenus tout public. La récompense est la m
 
 - Publicité : dans l'Application, *Réglages › Confidentialité › Confidentialité des pubs* (affiché là où la loi l'exige).
 - Suivi : *Réglages iOS › Confidentialité et sécurité › Suivi*.
-- Mesure d'audience, si elle est proposée : dans l'Application, *Réglages › Confidentialité › Partager des statistiques*. La désactiver arrête la collecte et efface l'identifiant de votre appareil. Les données déjà reçues par Google sont conservées 14 mois au maximum.
+- Mesure d'audience et rapports de plantage, s'ils sont proposés : dans l'Application, *Réglages › Confidentialité › Partager des statistiques*. Désactiver ce réglage arrête la collecte et efface de votre appareil l'identifiant de statistiques et les rapports de plantage pas encore envoyés. Les données déjà reçues par Google sont conservées 14 mois au maximum, et les rapports de plantage 90 jours.
 
 ## 5. Supprimer vos données
 
-Supprimer l'Application efface les données qu'elle garde sur votre appareil, pièces achetées comprises. Les sauvegardes de votre appareil et les données déjà envoyées à Game Center se gèrent avec Apple. Pour les données détenues par Google, utilisez les choix de la section 4 et les outils de Google (https://myaccount.google.com/data-and-privacy). Pour faire supprimer vos messages, écrivez-nous.
+Supprimer l'Application efface les données qu'elle garde sur votre appareil, pièces achetées comprises. Apple peut rendre le pack de départ après une réinstallation. Les sauvegardes de votre appareil et les données déjà envoyées à Game Center se gèrent avec Apple. Pour les données détenues par Google, utilisez les choix de la section 4 et les outils de Google (https://myaccount.google.com/data-and-privacy). Pour faire supprimer vos messages, écrivez-nous.
 
 ## 6. Vos droits
 
@@ -202,7 +204,7 @@ Les données restent sur votre appareil chaque fois que possible, et les échang
 
 ## 9. Utilisateurs aux États-Unis
 
-- Catégories de données : identifiants, usage de l'app, localisation approximative, données de diagnostic et, si vous nous écrivez, votre e-mail.
+- Catégories de données : identifiants, usage de l'app, achats, localisation approximative, données de diagnostic et, si vous nous écrivez, votre e-mail.
 - **Nous ne vendons pas vos données contre de l'argent.** Google peut utiliser des identifiants pour montrer de la publicité ciblée aux adultes, ce que certaines lois d'États qualifient de « vente » ou de « partage ». Vous pouvez vous y opposer en refusant le suivi d'Apple et, là où il s'affiche, avec *Réglages › Confidentialité › Confidentialité des pubs*. Cela ne concerne jamais un joueur qui déclare avoir moins de 18 ans.
 - Vous pouvez nous demander l'accès à vos données, leur correction ou leur suppression, sans aucune discrimination.
 
